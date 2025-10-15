@@ -2,7 +2,20 @@
   "expo": {
     "name": "dyad-react-native-expo-template",
     "slug": "dyad-react-native-expo-template",
-    "plugins": ["expo-router"],
-    "experiments": { "typedRoutes": false }
+    "plugins": [
+      "expo-router",
+      "expo-video",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "9359d3b4-570d-44fb-9e09-d72f809ba0c1"
+      }
+    },
+    "owner": "jewels3271"
   }
 }
